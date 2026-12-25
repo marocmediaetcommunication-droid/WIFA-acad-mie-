@@ -1,0 +1,8 @@
+{
+ "flow_free":{"cost":10,"limit":50,"window_h":24,"seconds":8,"approved":true,"auto":true,"verified":"2026-12-25","source":"https://support.google.com/flow/answer/16526234","notes":"Veo 3.1 Lite 720p, 18+, المستخدم يولد بحسابه"},
+ "flow_pro_paid":{"cost":10,"limit":1000,"window_h":720,"seconds":8,"approved":false,"auto":true,"verified":"2026-12-25","source":"https://support.google.com/flow/answer/16526234","notes":"مدفوع، يحتاج موافقة كوتش يونس"},
+ "dreamina_free":{"cost":null,"limit":null,"window_h":24,"approved":false,"auto":false,"verified":null,"source":"https://dreamina.capcut.com/pricing/dreamina-price","notes":"أدخل الرصيد والكلفة من الحساب"},
+ "leonardo_free":{"cost":null,"limit":150,"window_h":24,"approved":false,"auto":false,"verified":"2026-12-25","source":"https://leonardo.ai/faq","notes":"مخرجات عمومية: لا تستعمل صور ياسين"},
+ "kling_free":{"cost":null,"limit":null,"window_h":744,"approved":false,"auto":false,"verified":null,"source":"https://kling.ai","notes":"علامة مائية، غير تجاري"},
+ "runway_free":{"cost":null,"limit":125,"window_h":null,"approved":false,"auto":false,"verified":"2026-12-25","source":"https://help.runwayml.com/hc/en-us/articles/50404627334547","notes":"مرة واحدة، لا يتجدد"}
+}

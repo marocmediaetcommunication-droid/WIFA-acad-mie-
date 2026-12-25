@@ -1,0 +1,15 @@
+حزمة Flow — تجربة مهارة ياسين بلباس الأكاديمية (مقطع واحد 8 ثوانٍ)
+التاريخ: 2026-12-25 — التوليد بحساب كوتش يونس في Google Flow، مرة واحدة للتجربة.
+
+الخطوات:
+1. افتح Google Flow وأنشئ مشروعاً جديداً بصيغة عمودية 9:16 إن توفرت، وإلا 16:9 ونقصّ لاحقاً.
+2. ارفع صورتَي المرجع من مجلد refs: أولاً yassine_sheet.png (شخصية ياسين)، ثم kit.png (لباس الأكاديمية).
+3. الصق البرومبت الإنجليزي أدناه كما هو، وولّد مقطعاً واحداً 8 ثوانٍ فقط (10 أرصدة).
+4. حمّل المقطع وأرسله إلى Éclair؛ نضيف العنوان العربي والعداد 1–10 والموسيقى والصوت ونفحص الإطارات قبل أي نشر.
+
+البرومبت (انسخه كما هو):
+Stylized 3D cartoon animation, vertical video. The boy is exactly the character in the first reference image: same face, voluminous dark curly hair, warm brown skin, same proportions, decent faded-blue indoor futsal shoes. He wears exactly the football kit in the second reference image: black shirt with yellow V-neck collar, one wide horizontal yellow stripe across the mid-torso, vertical central column of red diamonds with yellow geometric patterns, black shorts with red and yellow side patterns, no text, no numbers, no logos. Small outdoor neighbourhood pitch, daylight. Static fixed camera, full body always in frame, feet and ball always clearly visible. He performs toe-taps on top of one football in place: alternating left and right foot tapping the top of the ball, ten clear rhythmic touches, the ball stays in one spot, arms slightly out for balance, and at the end he looks at the camera and smiles proudly. Real continuous lively motion, smooth animation, no other people, no text on screen, no watermark.
+
+تنبيهات:
+- إن تغيّر الوجه أو اللباس أو ظهر نص مشوه، لا تعيد التوليد أكثر من مرتين؛ أرسل النتيجة إلى Éclair للفحص أولاً.
+- لا تنشر المقطع قبل مراجعة Éclair واعتمادك.
